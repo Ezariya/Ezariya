@@ -59,8 +59,8 @@ My final year capstone project focusing on **Industry 4.0**. I developed a deep 
 ## 📈 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=radical&hide_border=true" alt="Abdeslam's Github Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME_HERE&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Ezariya&show_icons=true&theme=radical&hide_border=true" alt="Abdeslam's Github Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ezariya&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -69,13 +69,13 @@ My final year capstone project focusing on **Industry 4.0**. I developed a deep 
 
 * **Master's Preparation:** Deepening my knowledge in **Embedded Systems** and **Edge AI** deployment.
 * **Advanced Laravel:** Exploring event-driven architectures and queue systems for high-performance web apps.
-* **Generative AI:** Experimenting with style transfer (Anime/JoJo style) and image generation pipelines.
+
 
 ---
 
 ### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/abde-ssalam-ezaria-115656333)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ezariafroond@gmail.com)
 
 
 
@@ -89,30 +89,4 @@ My final year capstone project focusing on **Industry 4.0**. I developed a deep 
 
 
 
-
-Hi there! 👋 I'm ezaria 
-🚀 About Me
-I'm a passionate Data Analyst with a keen interest in uncovering insights from complex datasets and making data-driven decisions.
-Over the years, I’ve honed my skills in data analytics, data mining, and web development, allowing me to create powerful, 
-dynamic solutions across different domains.
-
-👨‍💻 What I Do:
-Data Analytics: I transform raw data into actionable insights through data wrangling, visualization, and statistical analysis.
-Data Mining: Proficient in discovering patterns and trends using advanced algorithms and techniques.
-Web Development: Skilled in building web applications that integrate with data pipelines, focusing on user-friendly dashboards and analytics tools.
-Data Structures: Strong understanding of data structures and algorithms to optimize performance and efficiency in handling large datasets.
-💼 Skills:
-Data Analysis Tools: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, Excel, Power BI, Tableau
-Web Development: HTML, CSS, JavaScript, React, Node.js
-Data Mining Techniques: Clustering, Classification, Regression, Association Rules
-Database Management: MySQL, PostgreSQL, MongoDB
-Machine Learning: Scikit-learn, TensorFlow, Keras
-Version Control: Git & GitHub
-🌱 Currently Learning:
-Advanced machine learning algorithms for predictive analytics.
-Improving my proficiency in cloud computing for data storage and processing.
-📈 Projects:
-📫 How to Reach Me:
-LinkedIn: www.linkedin.com/in/abde-ssalam-ezaria-115656333
-Email: ezariafroond@gmail.com
 
