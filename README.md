@@ -61,6 +61,7 @@ My final year capstone project focusing on **Industry 4.0**. I developed a deep 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Ezariya&show_icons=true&theme=radical&hide_border=true" alt="Abdeslam's Github Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ezariya&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+
 </p>
 
 ---
