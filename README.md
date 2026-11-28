@@ -1,10 +1,10 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Abdeslam%20Ezaria&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20AI%20%C2%B7%20Computer%20Vision%20%C2%B7%20MLOps%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=60" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=%20Ezaria&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20AI%20%C2%B7%20Computer%20Vision%20%C2%B7%20MLOps%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=60" width="100%" alt="header"/>
 
 <a href="https://github.com/Ezariya">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&lines=Master's+student+in+Embedded+Artificial+Intelligence;Building+AI+that+runs+on+the+edge;Computer+Vision+%7C+MLOps+%7C+Agentic+Systems;Data+Analyst+%C3%97+Full+Stack+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&lines=Embedded+Artificial+Intelligence;Building+AI+that+runs+on+the+edge;Computer+Vision+%7C+MLOps+%7C+Agentic+Systems;Data+Analyst+%C3%97+Full+Stack+Developer" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,6 +14,8 @@
 ![Profile views](https://komarev.com/ghpvc/?username=Ezariya&style=for-the-badge&color=00b8d4&label=PROFILE+VIEWS)
 
 </div>
+
+
 ---
 
 ### About Me
@@ -125,9 +127,8 @@ I bridge the gap between **high-throughput data systems** and **resource-constra
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ezariya&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
-
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ezariya&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ezariya&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
 <div align="center">
