@@ -24,7 +24,7 @@ I bridge the gap between **high-throughput data systems** and **resource-constra
 
 - **Current Focus:** TinyML & Edge AI quantization (ARM Cortex-M4F), distributed DataOps/MLOps, and Agentic AI architectures.
 - **Location:** Agadir, Morocco — open to **PFE / Pre-Employment Internships** in Europe and Morocco.
-- **Languages:** English (C2), French, Arabic, German.
+- **Languages:** English , French, Arabic, German.
 
 ---
 
