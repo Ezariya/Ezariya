@@ -33,28 +33,32 @@ I bridge the gap between **high-throughput data systems** and **resource-constra
 
 #### 1. Embedded AI, TinyML & Computer Vision
 
-| Project | Highlights & Impact | Stack | Access |
-| :--- | :--- | :--- | :---: |
-| **TinyML Motion Classifier (Cortex-M4F)** | Quantized 4-class gesture model exported as C-array (`model_data.h`). **6.28 KB** INT8 TFLite footprint with **0.00 pp** quantization accuracy drop. | `TensorFlow` `TFLite Micro` `C/C++` `Python` | [![Request Access](https://img.shields.io/badge/Private-Request_Access-red?style=flat-square&logo=lock)](https://github.com/ezariya/ezariya/issues/new?title=Access+Request:+TinyML+Motion+Classifier&body=Hi+Abdeslam%2C%0A%0AI+would+like+to+request+access+to+the+**TinyML+Motion+Classifier**+repository.%0A%0A**Name+%2F+Company%3A**+%0A**Role%3A**+) |
-| **Edge Road-Damage Detection (YOLOv8)** | Compressed `YOLOv8_Small_RDD` (trained on RDD2022) from **44.8 MB FP32 ONNX** to **11.5 MB INT8 TFLite** for smart-city edge deployment. | `YOLOv8` `ONNX` `TFLite` `OpenCV` | [![Public Repo](https://img.shields.io/badge/Public-View_Repo-2ea44f?style=flat-square&logo=github)](https://github.com/ezariya/REPLACE-WITH-REPO-NAME) |
-| **Real-Time Facial Recognition & Agent Pipeline** | 512-d face embeddings, anti-spoofing, blur filtering, and multi-object tracking paired with an authenticated browser-harvesting agent. | `PyTorch` `OpenCV` `Playwright` `Stagehand` | [![Request Access](https://img.shields.io/badge/Private-Request_Access-red?style=flat-square&logo=lock)](https://github.com/ezariya/ezariya/issues/new?title=Access+Request:+Facial+Recognition+Pipeline&body=Hi+Abdeslam%2C%0A%0AI+would+like+to+request+access+to+the+**Real-Time+Facial+Recognition+Pipeline**+repository.%0A%0A**Name+%2F+Company%3A**+%0A**Role%3A**+) |
-| **Autonomous Maze-Solving Robot (ARB)** | RFID- and ultrasonic-guided autonomous robot built for the ARB robotics competition with real-time pathfinding simulation. | `C++` `Embedded` `RFID` `Ultrasonic` | [![Public Repo](https://img.shields.io/badge/Public-View_Repo-2ea44f?style=flat-square&logo=github)](https://github.com/ezariya/REPLACE-WITH-REPO-NAME) |
-| **CNN Motor Predictive Maintenance (PFE)** | Thermal-imaging fault detection system for electrical motors trained on ~500 thermal images. | `TensorFlow` `Keras` `CNN` `Python` | [![Public Repo](https://img.shields.io/badge/Public-View_Repo-2ea44f?style=flat-square&logo=github)](https://github.com/ezariya/REPLACE-WITH-REPO-NAME) |
+
+| Project | Highlights & Impact | Stack |
+| :--- | :--- | :--- |
+| **TinyML Motion Classifier (Cortex-M4F)** | Quantized 4-class gesture model exported as C-array (`model_data.h`). **6.28 KB** INT8 TFLite footprint with **0.00 pp** quantization accuracy drop. | `TensorFlow` `TFLite Micro` `C/C++` `Python` |
+| **Edge Road-Damage Detection (YOLOv8)** | Compressed `YOLOv8_Small_RDD` (trained on RDD2022) from **44.8 MB FP32 ONNX** to **11.5 MB INT8 TFLite** for smart-city edge deployment. | `YOLOv8` `ONNX` `TFLite` `OpenCV` |
+| **Real-Time Facial Recognition & Agent Pipeline** | 512-d face embeddings, anti-spoofing, blur filtering, and multi-object tracking paired with an authenticated browser-harvesting agent. | `PyTorch` `OpenCV` `Playwright` `Stagehand` |
+| **Autonomous Maze-Solving Robot (ARB)** | RFID- and ultrasonic-guided autonomous robot built for the ARB robotics competition with real-time pathfinding simulation. | `C++` `Embedded` `RFID` `Ultrasonic` |
+| **CNN Motor Predictive Maintenance (PFE)** | Thermal-imaging fault detection system for electrical motors trained on ~500 thermal images. | `TensorFlow` `Keras` `CNN` `Python` |
 
 #### 2. DataOps, MLOps & Distributed Systems
 
-| Project | Highlights & Impact | Stack | Access |
-| :--- | :--- | :--- | :---: |
-| **Air Quality DataOps & MLOps Pipeline** | End-to-end streaming and batch pipeline ingesting OpenAQ sensor data for Moroccan stations with automated coverage checks, DAG orchestration, and experiment tracking. | `Kafka` `Airflow` `MLflow` `PostgreSQL` `Docker` | [![Request Access](https://img.shields.io/badge/Private-Request_Access-red?style=flat-square&logo=lock)](https://github.com/ezariya/ezariya/issues/new?title=Access+Request:+air-quality-dataops-mlops&body=Hi+Abdeslam%2C%0A%0AI+would+like+to+request+access+to+the+**air-quality-dataops-mlops**+repository.%0A%0A**Name+%2F+Company%3A**+%0A**Role%3A**+) |
-| **Distributed Smart-City Traffic Prediction** | Edge-Cloud hybrid architecture combining CV, GNNs, and RL for real-time traffic control and routing across MQTT/Kafka streams. | `Edge-Cloud` `GNN` `Kafka` `MQTT` `SUMO` | [![Request Access](https://img.shields.io/badge/Private-Request_Access-red?style=flat-square&logo=lock)](https://github.com/ezariya/ezariya/issues/new?title=Access+Request:+Smart-City+Traffic+Prediction&body=Hi+Abdeslam%2C%0A%0AI+would+like+to+request+access+to+the+**Distributed+Smart-City+Traffic+Prediction**+project.%0A%0A**Name+%2F+Company%3A**+%0A**Role%3A**+) |
+
+| Project | Highlights & Impact | Stack |
+| :--- | :--- | :--- |
+| **Air Quality DataOps & MLOps Pipeline** | End-to-end streaming and batch pipeline ingesting OpenAQ sensor data for Moroccan stations with automated coverage checks, DAG orchestration, and experiment tracking. | `Kafka` `Airflow` `MLflow` `PostgreSQL` `Docker` |
+| **Distributed Smart-City Traffic Prediction** | Edge-Cloud hybrid architecture combining CV, GNNs, and RL for real-time traffic control and routing across MQTT/Kafka streams. | `Edge-Cloud` `GNN` `Kafka` `MQTT` `SUMO` |
+
 
 #### 3. Agentic AI & Full-Stack Engineering
 
-| Project | Highlights & Impact | Stack | Access |
-| :--- | :--- | :--- | :---: |
-| **Lead Qualification & Outreach Platform** | Full-stack B2B platform featuring semantic search, a Text-to-SQL database agent, dynamic analytics dashboards, and automated cold-email enrichment. | `React` `TypeScript` `Laravel` `Node.js` `PostgreSQL` | [![Request Access](https://img.shields.io/badge/Private-Request_Access-red?style=flat-square&logo=lock)](https://github.com/ezariya/ezariya/issues/new?title=Access+Request:+Lead+Qualification+Platform&body=Hi+Abdeslam%2C%0A%0AI+would+like+to+request+access+to+the+**Lead+Qualification+and+Outreach+Platform**+repository.%0A%0A**Name+%2F+Company%3A**+%0A**Role%3A**+) |
-| **LLM Memory Wall** | Interactive conversation memory workspace blending vector similarity search with knowledge-graph relationships. | `Qdrant` `LangGraph` `TypeScript` `React` | [![Request Access](https://img.shields.io/badge/Private-Request_Access-red?style=flat-square&logo=lock)](https://github.com/ezariya/ezariya/issues/new?title=Access+Request:+LLM+Memory+Wall&body=Hi+Abdeslam%2C%0A%0AI+would+like+to+request+access+to+the+**LLM+Memory+Wall**+repository.%0A%0A**Name+%2F+Company%3A**+%0A**Role%3A**+) |
-| **AI Agency Workflow Hub (2,055+ Workflows)** | Searchable, categorized web repository indexing over 2,055 production n8n automation workflows. | `n8n` `TypeScript` `React` `Node.js` | [![Public Repo](https://img.shields.io/badge/Public-View_Repo-2ea44f?style=flat-square&logo=github)](https://github.com/ezariya/REPLACE-WITH-REPO-NAME) |
+| Project | Highlights & Impact | Stack |
+| :--- | :--- | :--- |
+| **Lead Qualification & Outreach Platform** | Full-stack B2B platform featuring semantic search, a Text-to-SQL database agent, dynamic analytics dashboards, and automated cold-email enrichment. | `React` `TypeScript` `Laravel` `Node.js` `PostgreSQL` |
+| **LLM Memory Wall** | Interactive conversation memory workspace blending vector similarity search with knowledge-graph relationships. | `Qdrant` `LangGraph` `TypeScript` `React` |
+| **AI Agency Workflow Hub (2,055+ Workflows)** | Searchable, categorized web repository indexing over 2,055 production n8n automation workflows. | `n8n` `TypeScript` `React` `Node.js` |
+
 
 #### Research & Publications
 - **You Only Look Once on Vehicle Detection** *(2026)* — Systematic LaTeX literature review benchmarking YOLOv5 through YOLOv12 architectures on the UA-DETRAC dataset.
