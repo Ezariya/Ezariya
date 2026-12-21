@@ -63,7 +63,9 @@ I bridge the gap between **high-throughput data systems** and **resource-constra
 #### Research & Publications
 - **You Only Look Once on Vehicle Detection** *(2026)* — Systematic LaTeX literature review benchmarking YOLOv5 through YOLOv12 architectures on the UA-DETRAC dataset.
 
----
+Get in Touch
+
+Have a question, collaboration inquiry, or need access to private repositories or additional documentation? Feel free to reach out—I'd be happy to connect!
 
 ### Tech Stack
 
